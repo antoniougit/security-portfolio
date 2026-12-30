@@ -1,6 +1,6 @@
 # Security Portfolio
 
-I'm a Software and Automation Engineer moving into Cybersecurity,
+I'm a Software and Automation Engineer,
 currently completing an MSc in Cybersecurity (expected June 2027).
 
 This repository collects hands-on security work from my home lab. All
@@ -9,7 +9,7 @@ run myself.
 
 ## Projects
 
-- **[Penetration test: Metasploitable 2](pentest-metasploitable2/)** —
+- **[Penetration test: Metasploitable 2](pentest-metasploitable2/)** -
   A full walkthrough from scanning to root: service enumeration with
   Nmap and Nikto, remote code execution through the distccd backdoor,
   and privilege escalation to root. Includes findings, evidence and
