@@ -3,7 +3,7 @@
 I'm a Software and Automation Engineer,
 currently completing an MSc in Cybersecurity (expected June 2027).
 
-This repository collects hands-on security work from my home lab. All
+This repo collects hands-on security work from my home lab. All
 testing is performed against deliberately vulnerable machines that I
 run myself.
 
