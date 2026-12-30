@@ -1,8 +1,5 @@
 # Security Portfolio
 
-I'm a Software and Automation Engineer,
-currently completing an MSc in Cybersecurity (expected June 2027).
-
 This repo collects hands-on security work from my home lab. All
 testing is performed against deliberately vulnerable machines that I
 run myself.
@@ -15,10 +12,3 @@ run myself.
   and privilege escalation to root. Includes findings, evidence and
   remediation.
 
-## Background
-
-Seven years in web development and automation (JavaScript, Python,
-Linux, REST APIs), with earlier experience in IT administration. Now
-focused on security engineering and detection.
-
-- LinkedIn: https://www.linkedin.com/in/antonioug/
